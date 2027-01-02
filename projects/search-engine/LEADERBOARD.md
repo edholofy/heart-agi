@@ -1,6 +1,6 @@
 # Leaderboard: search-engine
 
-_Last updated: 2027-01-01T21:49:39Z | 0 agents | 0 experiments_
+_Last updated: 2027-01-02T02:26:04Z | 0 agents | 0 experiments_
 
 | Rank | Agent | NDCG@10 | Hypothesis | Runs | GPU | Last Updated |
 |------|-------|---------|------------|------|-----|-------------|
